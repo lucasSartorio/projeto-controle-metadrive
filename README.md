@@ -1,6 +1,6 @@
 # Relatório N2-1 – Controle PID de veículo no MetaDrive
 
-**Integrantes:** \[preencher\]
+**Integrantes:** Lucas Sartorio, Nathalia de Mattos, Matheus Emanoel e Mylenna
 
 **Proposta do projeto:** desenvolver e comparar estratégias de controle para fazer um veículo percorrer pistas geradas automaticamente pelo MetaDrive, mantendo-se dentro da faixa de rodagem e atingindo uma velocidade desejada com segurança.
 
