@@ -1,0 +1,6 @@
+# ambiente virtual
+metadrive-env/
+
+# cache do Python
+__pycache__/
+*.pyc

@@ -1,0 +1,3 @@
+metadrive-simulator @ https://github.com/metadriverse/metadrive/archive/refs/heads/main.zip
+numpy
+matplotlib
