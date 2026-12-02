@@ -4,3 +4,6 @@ metadrive-env/
 # cache do Python
 __pycache__/
 *.pyc
+
+# dados gerados pelo passo 1 da rede neural (arquivo grande)
+rede_neural/dados.npz
